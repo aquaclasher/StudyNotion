@@ -1,5 +1,7 @@
 const { eventNames } = require("../../models/section");
 
+const FRONTEND_URL = require("./frontendUrl");
+
 const otpTemplate = (otp, name) => {
 	return `<!DOCTYPE html>
 	<html>
@@ -68,8 +70,8 @@ const otpTemplate = (otp, name) => {
 	
 	<body>
 		<div class="container">
-			<a href=""><img class="logo"
-					src="https://i.postimg.cc/T2VnsNZ5/Logo.png" alt="StudyNotion Logo"></a>
+			<a href="${FRONTEND_URL}"><img class="logo"
+					src="https://res.cloudinary.com/dimgdnboj/image/upload/v1777888352/StudyNotion/c9pc2ohnkmpqcqetwgkr.png" alt="StudyNotion Logo"></a>
 			<div class="message">OTP Verification Email</div>
 			<div class="body">
 				<p>Dear ${name}</p>

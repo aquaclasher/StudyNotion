@@ -1,3 +1,5 @@
+const FRONTEND_URL = require("./frontendUrl");
+
 exports.courseEnrollmentEmail = (courseName, name) => {
     return `<!DOCTYPE html>
     <html>
@@ -67,7 +69,7 @@ exports.courseEnrollmentEmail = (courseName, name) => {
     
     <body>
         <div class="container">
-            <a href=""><img class="logo" src="https://i.postimg.cc/T2VnsNZ5/Logo.png"
+            <a href="${FRONTEND_URL}"><img class="logo" src="https://res.cloudinary.com/dimgdnboj/image/upload/v1777888352/StudyNotion/c9pc2ohnkmpqcqetwgkr.png"
                     alt="StudyNotion Logo"></a>
             <div class="message">Course Registration Confirmation</div>
             <div class="body">
@@ -76,7 +78,7 @@ exports.courseEnrollmentEmail = (courseName, name) => {
                     are excited to have you as a participant!</p>
                 <p>Please log in to your learning dashboard to access the course materials and start your learning journey.
                 </p>
-                <a class="cta" href="https://study-notion-mern-stack.netlify.app/dashboard/enrolled-courses">Go to Dashboard</a>
+                <a class="cta" href="${FRONTEND_URL}/dashboard/enrolled-courses">Go to Dashboard</a>
             </div>
             <div class="support">If you have any questions or need assistance, please feel free to reach out to us at 
             <a href="mailto:swapnil.is23@bmsce.ac.in">swapnil.is23@bmsce.ac.in</a>. We are here to help!</div>

@@ -1,7 +1,8 @@
 import { toast } from "react-hot-toast";
 import { studentEndpoints } from "../apis";
 import { apiConnector } from "../apiConnector";
-import rzpLogo from "../../assets/Logo/rzp_logo.png"
+// Use Cloudinary-hosted logo for Razorpay checkout (works across banks/netbanking)
+const RAZORPAY_LOGO_URL = "https://res.cloudinary.com/dimgdnboj/image/upload/q_auto/f_auto/v1777888352/StudyNotion/c9pc2ohnkmpqcqetwgkr.png";
 import { setPaymentLoading } from "../../slices/courseSlice";
 import { resetCart } from "../../slices/cartSlice";
 
@@ -75,7 +76,7 @@ export async function buyCourse(token, coursesId, userDetails, navigate, dispatc
             order_id: orderResponse.data.message.id,
             name: "StudyNotion",
             description: "Thank You for Purchasing the Course",
-            image: rzpLogo,
+            image: RAZORPAY_LOGO_URL,
             prefill: {
                 name: userDetails.firstName,
                 email: userDetails.email
